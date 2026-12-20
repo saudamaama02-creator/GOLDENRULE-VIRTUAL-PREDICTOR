@@ -1,0 +1,17 @@
+{
+  "app_name": "GOLDENRULE VIRTUAL PREDICTOR",
+  "short_name": "GR PREDICTOR",
+  "version": "0.1.0",
+  "country": "Ghana",
+  "currency": "GHS",
+  "leagues": ["10839", "10840"],
+  "markets": [
+    "Over/Under",
+    "BTTS",
+    "1X2",
+    "Double Chance",
+    "Correct Score"
+  ],
+  "max_selections": 3,
+  "theme": "dark"
+}
